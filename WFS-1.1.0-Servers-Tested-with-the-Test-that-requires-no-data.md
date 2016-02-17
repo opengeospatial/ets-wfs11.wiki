@@ -2,6 +2,13 @@
 
 Server Name | Passed | Problem
 --- | --- | --- |
-[deegree3-Utah-Demo](http://demo.deegree.org/utah-workspace/services/wfs110?request=GetCapabilities&service=WFS) | PASSED | | 
+[deegree3-Utah-Demo](http://demo.deegree.org/utah-workspace/services/wfs110?request=GetCapabilities&service=WFS) | PASSED | |
+[WFS/geonames](​http://services.nationalmap.gov/arcgis/services/WFS/geonames/MapServer/WFSServer?request=GetCapabilities&service=WFS) | NOT PASSED | POST Encoding not implemented |
+[WFS/govunits](​http://services.nationalmap.gov/arcgis/services/WFS/govunits/MapServer/WFSServer) | NOT PASSED | POST Encoding not implemented |
+[WFS/structures](​http://services.nationalmap.gov/arcgis/services/WFS/structures/MapServer/WFSServer) | NOT PASSED | POST Encoding not implemented |
+[WFS/transportation](​http://services.nationalmap.gov/arcgis/services/WFS/transportation/MapServer/WFSServer) | NOT PASSED | POST Encoding not implemented |
+[WFS/Geochemical and mineralogical data from soils in the conterminous United States](​http://mrdata.usgs.gov/wfs/ds801?request=getcapabilities&service=WFS&version=1.0.0&) | NOT PASSED | POST Encoding not implemented |
+[WFS/National Geochemical Database: Rock](​http://mrdata.usgs.gov/wfs/ngdbrock?request=getcapabilities&service=WFS&version=1.0.0) | NOT PASSED | POST Encoding not implemented |
+[WFS/Geologic maps of US states](http://mrdata.usgs.gov/wfs/sgmc?request=getcapabilities&service=WFS&version=1.0.0) | NOT PASSED | POST Encoding not implemented |
 [OKMAPS](http://http://okmaps.org/geoserver/wfs?VERSION=1.1.0&REQUEST=GetCapabilities&SERVICE=WFS) | NOT TESTED | |
 [NSDI](https://nsidc.org/cgi-bin/atlas_south?service=WFS&request=GetCapabilities&version=1.1.0) | NOT TESTED | |
