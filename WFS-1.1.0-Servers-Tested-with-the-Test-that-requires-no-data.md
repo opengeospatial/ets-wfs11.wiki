@@ -1,6 +1,6 @@
 ## 2015
 
-Server Name | Passed | Problem
+Server Name | Passed | Problem |
 --- | --- | --- |
 [deegree3-Utah-Demo](http://demo.deegree.org/utah-workspace/services/wfs110?request=GetCapabilities&service=WFS) | PASSED | |
 [geonames](http://services.nationalmap.gov/arcgis/services/WFS/geonames/MapServer/WFSServer?request=GetCapabilities&service=WFS) | NOT PASSED | POST Encoding not implemented |
