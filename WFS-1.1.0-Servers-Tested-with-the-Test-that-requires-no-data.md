@@ -13,6 +13,7 @@ Server Name | Passed GET | Passed POST | GET Problems | POST Problems |
 [govunits](http://services.nationalmap.gov/arcgis/services/WFS/govunits/MapServer/WFSServer?request=GetCapabilities&service=WFS) | NO | NO | * Same result as for "geonames" | * POST Encoding not implemented |
 
 *Partly tested servers:*
+
 Server Name | Passed GET | Passed POST | GET Problems | POST Problems |
 --- | --- | --- | --- | --- |
 [structures](http://services.nationalmap.gov/arcgis/services/WFS/structures/MapServer/WFSServer?request=GetCapabilities&service=WFS) | | NO | | * POST Encoding not implemented |
