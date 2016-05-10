@@ -12,7 +12,7 @@ Server Name | Passed GET | Passed POST | GET Problems | POST Problems |
 [geonames](http://services.nationalmap.gov/arcgis/services/WFS/geonames/MapServer/WFSServer?request=GetCapabilities&service=WFS) | NO | NO | * **Failures in total: 6;**<br> * 1 GetCapabilities test fails as no exception is returned although one is expected (e.g. http://services.nationalmap.gov/arcgis/services/WFS/geonames/MapServer/WFSServer?&version=1.1.0&request=GetCapabilities; Error message: "Cannot find the declaration of element 'wfs:WFS_Capabilities'");<br> * 1 DescribeFeatureType test fails as "The MIME returned for a DescribeFeatureType request where no specific output format is requested is not &quot;text/xml; subtype=gml/3.1.1&quot; (instead: text/xml)";<br> * 1 DescribeFeatureType test fails as "The response for an invalid DescribeFeatureType request is not an exception (see http://services.nationalmap.gov/arcgis/services/WFS/geonames/MapServer/WFSServer?&request=DescribeFeatureType&version=1.1.0)";<br> * 1 GetFeature test fails as "The MIME returned for a GetFeature request where no specific output format is requested is not &quot;text/xml;subtype=gml/3.1.1&quot; (instead: text/xml)";<br> * 2 GetFeature tests fail as "The @exceptionCode attribute must have the value "MissingParameterValue". The included exception code is: NoApplicableCode." | * POST Encoding not implemented |
 [govunits](http://services.nationalmap.gov/arcgis/services/WFS/govunits/MapServer/WFSServer?request=GetCapabilities&service=WFS) | NO | NO | * Same result as for "geonames" | * POST Encoding not implemented |
 
-*Partly tested servers:*
+**Partly tested servers:**
 
 Server Name | Passed GET | Passed POST | GET Problems | POST Problems |
 --- | --- | --- | --- | --- |
